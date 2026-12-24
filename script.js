@@ -75,7 +75,7 @@ const count = document.querySelector("#work-count");
 const moreButton = document.querySelector("#show-more-projects");
 const moreStatus = document.querySelector("#work-more-status");
 let activeFilter = "all";
-let visibleLimit = 6;
+let visibleLimit = 8;
 function updateProjects() {
   const matching = cards.filter(card => activeFilter === "all" || card.dataset.category === activeFilter);
   cards.forEach(card => {
@@ -86,12 +86,12 @@ function updateProjects() {
   if (moreStatus) moreStatus.textContent = activeFilter === "all" ? `Showing ${Math.min(visibleLimit, matching.length)} of ${matching.length} website concepts` : `Showing ${Math.min(visibleLimit, matching.length)} of ${matching.length} matching concepts`;
   if (moreButton) {
     moreButton.hidden = matching.length <= visibleLimit;
-    moreButton.innerHTML = `Show ${Math.min(6, matching.length - visibleLimit)} more <b>＋</b>`;
+    moreButton.innerHTML = `Show ${Math.min(8, matching.length - visibleLimit)} more <b>＋</b>`;
   }
 }
 filters.forEach(button => button.addEventListener("click", () => {
   activeFilter = button.dataset.filter;
-  visibleLimit = 6;
+  visibleLimit = 8;
   filters.forEach(item => {
     const active = item === button;
     item.classList.toggle("active", active);
@@ -99,7 +99,7 @@ filters.forEach(button => button.addEventListener("click", () => {
   });
   updateProjects();
 }));
-if (moreButton) moreButton.addEventListener("click", () => { visibleLimit += 6; updateProjects(); });
+if (moreButton) moreButton.addEventListener("click", () => { visibleLimit += 8; updateProjects(); });
 updateProjects();
 
 // Demo cards open only their configured live URL in a new tab; they never fall back to WhatsApp.
@@ -176,8 +176,8 @@ const waPopup = document.querySelector("#whatsapp-popup");
 const waPopupClose = document.querySelector("#wa-popup-close");
 const waPopupMain = document.querySelector("#wa-popup-main");
 if (waPopup && waPopupClose && waPopupMain) {
-  const waMessage = "Looking for a professional website for your business? Message me on WhatsApp to discuss your requirements.";
-  waPopupMain.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hi Wasif, " + waMessage)}`;
+  const waMessage = "Hi Wasif, I visited your portfolio and I'm looking for a professional website or another service for my business. I'd like to discuss my requirements with you.";
+  waPopupMain.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMessage)}`;
   let popupTimer = window.setTimeout(() => {
     waPopup.hidden = false;
     requestAnimationFrame(() => waPopup.classList.add("is-visible"));

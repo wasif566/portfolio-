@@ -1,0 +1,46 @@
+{
+  "rules": {
+    "PAKISTAN": {
+      "priceList": "PKR",
+      "discountPercent": 0,
+      "minimumOrder": 0,
+      "payment": "PKR",
+      "countries": ["PK"]
+    },
+    "INDIA": {
+      "priceList": "INR",
+      "discountPercent": 0,
+      "minimumOrder": 50,
+      "payment": "INR",
+      "countries": ["IN"]
+    },
+    "ASIA": {
+      "priceList": "USD",
+      "discountPercent": 30,
+      "minimumOrder": 0,
+      "payment": "USD",
+      "countries": ["AF", "AM", "AZ", "BD", "BT", "BN", "KH", "CN", "GE", "HK", "ID", "IL", "IQ", "IR", "JO", "JP", "KG", "KP", "KR", "KZ", "LA", "LB", "LK", "MM", "MN", "MO", "MV", "MY", "NP", "PH", "PS", "SG", "SY", "TH", "TJ", "TL", "TM", "TR", "TW", "UZ", "VN", "YE"]
+    },
+    "UK": {
+      "priceList": "GBP",
+      "discountPercent": 0,
+      "minimumOrder": 0,
+      "payment": "GBP",
+      "countries": ["GB", "UK", "IM", "JE", "GG", "GI", "FK", "SH", "GS"]
+    },
+    "EUROPE": {
+      "priceList": "EUR",
+      "discountPercent": 0,
+      "minimumOrder": 0,
+      "payment": "EUR",
+      "countries": ["AD", "AL", "AT", "AX", "BA", "BE", "BG", "BY", "CH", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FO", "FR", "GR", "HR", "HU", "IE", "IS", "IT", "LI", "LT", "LU", "LV", "MC", "MD", "ME", "MK", "MT", "NL", "NO", "PL", "PT", "RO", "RS", "RU", "SE", "SI", "SJ", "SK", "SM", "UA", "VA", "XK"]
+    },
+    "WORLD": {
+      "priceList": "USD",
+      "discountPercent": 0,
+      "minimumOrder": 0,
+      "payment": "USD",
+      "countries": ["*"]
+    }
+  }
+}

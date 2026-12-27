@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order Summary | Social Expert</title>
+<link rel="icon" href="images/shopping-bag.png">
+<link rel="stylesheet" href="style.css">
+  <script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '681008867627635');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=681008867627635&ev=PageView&noscript=1"
+/></noscript>
+</head>
+<body class="checkout">
+<main>
+  <h1>Order Summary</h1>
+  <p class="loading" id="loading" role="status">Loading your order</p>
+  <div class="panel" id="empty" hidden><h2>There is no order to pay for yet</h2><p>Add a service to your cart, then come back here.</p><a class="btn" href="index.html">Choose a service</a></div>
+  <div id="page" hidden>
+    <section class="panel"><table><thead><tr><th>Platform</th><th>Service</th><th>Quantity</th><th>Link</th><th>Price</th></tr></thead><tbody id="items"></tbody></table>
+      <p class="total">Total: <strong id="total"></strong></p><p class="more"><a href="index.html">Add more services</a></p></section>
+    <section class="panel"><h2>Payment Method</h2>
+      <div class="method"><b id="method"></b><span>Amount to pay <strong id="payAmount"></strong><small id="about" hidden></small></span></div>
+      <div id="details"></div>
+      <p class="note pay-note">Need a different payment method? <a id="otherMethod" target="_blank" rel="noopener">Ask on WhatsApp</a>.</p></section>
+    <section class="panel"><h2>Submit your order</h2>
+      <label for="note">Additional Comment</label><textarea id="note" rows="4" placeholder="Any special instructions or comments"></textarea>
+      <a class="btn" id="send" href="#" target="_blank" rel="noopener">Submit Order</a>
+      <p class="note">WhatsApp opens with your order written out. Attach your payment screenshot there and press send.</p>
+      <div class="sent" id="sent" role="status" hidden>Your order is ready in WhatsApp. Press send there and attach the screenshot. <a id="again" target="_blank" rel="noopener">Open WhatsApp again</a> or <button type="button" class="link" id="fresh">start a new order</button>.</div></section>
+  </div>
+</main>
+<script src="pricing.js"></script>
+<script src="checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "USD": {
+    "method": "PayPal",
+    "description": "Pay with PayPal, then take a screenshot. You will send it with your order on WhatsApp.",
+    "name": "Imran",
+    "email": "imrangee73@hotmail.co.uk"
+  },
+  "GBP": {
+    "method": "PayPal",
+    "description": "Pay with PayPal, then take a screenshot. You will send it with your order on WhatsApp.",
+    "name": "Imran",
+    "email": "imrangee73@hotmail.co.uk"
+  },
+  "EUR": {
+    "method": "PayPal",
+    "description": "Pay with PayPal, then take a screenshot. You will send it with your order on WhatsApp.",
+    "name": "Imran",
+    "email": "imrangee73@hotmail.co.uk"
+  },
+  "PKR": {
+    "method": "EasyPaisa / JazzCash",
+    "description": "Pay with EasyPaisa or JazzCash, then take a screenshot. You will send it with your order on WhatsApp.",
+    "name": "Muhammad Wasif",
+    "number": "03266438812"
+  },
+  "INR": {
+    "method": "Paytm / PhonePe / UPI / GPay",
+    "description": "Pay with Paytm, PhonePe, UPI or GPay, then take a screenshot. You will send it with your order on WhatsApp.",
+    "name": "Muhammad Wasif",
+    "qrCode": "images/india-qr.jpg"
+  }
+}
